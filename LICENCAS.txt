@@ -1,0 +1,22 @@
+Iris Music: componentes de terceiros
+
+O Iris Music inclui, sem modificação, os programas abaixo. Eles rodam como processos
+separados e continuam sob as próprias licenças.
+
+FFmpeg e FFprobe 8.1.2
+  Licença: GNU GPL versão 3 (compilado com --enable-gpl --enable-version3)
+  Texto da licença: https://www.gnu.org/licenses/gpl-3.0.txt
+  Código-fonte: https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz
+  Compilação e scripts: https://www.martin-riedl.de e https://git.martin-riedl.de/ffmpeg/build-script
+
+yt-dlp 2026.08.19
+  Licença: Unlicense. O executável reúne componentes GPLv3+ e é distribuído sob a GPLv3+.
+  Código-fonte e licenças: https://github.com/yt-dlp/yt-dlp
+
+Deno 2.9.5
+  Licença: MIT
+  Código-fonte: https://github.com/denoland/deno
+
+Uso do áudio
+  Nos sites de música, o app salva a prévia que o player toca. Isso não dá licença de uso.
+  Para publicar um trabalho, licencie a faixa no site de origem.
