@@ -9,9 +9,11 @@ FFmpeg e FFprobe 8.1.2
   Código-fonte: https://ffmpeg.org/releases/ffmpeg-8.1.2.tar.xz
   Compilação e scripts: https://www.martin-riedl.de e https://git.martin-riedl.de/ffmpeg/build-script
 
-yt-dlp 2026.08.19
+yt-dlp 2026.12.12
   Licença: Unlicense. O executável reúne componentes GPLv3+ e é distribuído sob a GPLv3+.
   Código-fonte e licenças: https://github.com/yt-dlp/yt-dlp
+  Do pacote oficial para macOS, só a parte para Apple Silicon. As licenças dos componentes
+  estão em Contents/Resources/bin/mac/motor/_internal/THIRD_PARTY_LICENSES.txt.
 
 Deno 2.9.5
   Licença: MIT
